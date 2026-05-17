@@ -1,0 +1,836 @@
+@media (min-width: 1200px) {
+  .container {
+    width: 1172px;
+  }
+}
+
+@media (min-width: 1281px) and (max-width: 1440px) {
+  html {
+    font-size: 46%;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1280px) {
+  html {
+    font-size: 42%;
+  }
+}
+
+@media (min-width: 992px) {
+  /* =============== */
+  .col_gap_30 {
+    margin: 0 -1.5rem;
+  }
+  .col_gap_30 > * {
+    padding: 0 1.5rem;
+  }
+
+  .col_gap_20 {
+    margin: 0 -1rem;
+  }
+  .col_gap_20 > * {
+    padding: 0 1rem;
+  }
+
+  .col_gap_16 {
+    margin: 0 -0.8rem;
+  }
+  .col_gap_16 > * {
+    padding: 0 0.8rem;
+  }
+
+  .col_gap_40 {
+    margin: 0 -2rem;
+  }
+  .col_gap_40 > * {
+    padding: 0 2rem;
+  }
+
+  .col_gap_60 {
+    margin: 0 -3rem;
+  }
+  .col_gap_60 > * {
+    padding: 0 3rem;
+  }
+
+  .col_gap_70 {
+    margin: 0 -3rem;
+  }
+  .col_gap_70 > * {
+    padding: 0 3rem;
+  }
+
+  .col_gap_45 {
+    margin: 0 -2.25rem;
+  }
+  .col_gap_45 > * {
+    padding: 0 2.25rem;
+  }
+
+  .col_gap_32 {
+    margin: 0 -1.6rem;
+  }
+  .col_gap_32 > * {
+    padding: 0 1.6rem;
+  }
+
+  .col_gap_34 {
+    margin: 0 -1.7rem;
+  }
+  .col_gap_34 > * {
+    padding: 0 1.7rem;
+  }
+
+  .col_gap_35 {
+    margin: 0 -1.75rem;
+  }
+  .col_gap_35 > * {
+    padding: 0 1.75rem;
+  }
+
+  .col_gap_50 {
+    margin: 0 -2.5rem;
+  }
+  .col_gap_50 > * {
+    padding: 0 2.5rem;
+  }
+}
+
+/* ------ Medium devices (tablets, 991px and down) -----*/
+@media (max-width: 991px) {
+  html {
+    font-size: 46%;
+  }
+
+  br {
+    display: none;
+  }
+
+  :root {
+    --header_height: 7.7rem;
+  }
+
+  .main_content > * {
+    padding: 6rem 0;
+  }
+
+  .container {
+    padding: 0 2.4rem;
+  }
+
+  .col_gap_40,
+  .col_gap_30 {
+    gap: 2.5rem 0;
+  }
+
+  .content .button {
+    margin: 0 auto;
+  }
+
+  /* =========== Header area ========== */
+  .menu_bottom nav {
+    display: flex !important;
+  }
+  .mobile_menu {
+    position: fixed;
+    height: 0 !important;
+    width: 100vw;
+    left: 0;
+    background: #000;
+    flex-direction: column;
+    transition: 0.25s ease;
+    top: var(--fullMenuHeight);
+    overflow: hidden;
+    gap: 3.5rem;
+    overflow-y: auto;
+    z-index: 999;
+  }
+
+  .mobile_menu::-webkit-scrollbar {
+    display: none;
+    scrollbar-width: 0;
+  }
+
+  .menu_toggled .mobile_menu {
+    height: calc(100vh - var(--fullMenuHeight)) !important;
+    padding: 3rem 0;
+  }
+
+  .logo {
+    position: relative;
+    left: 0;
+    top: 0;
+    transform: translate(0, 0);
+  }
+
+  .logo img {
+    width: 15rem !important;
+  }
+
+  .menu_right {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .social_media_icons {
+    padding: 0;
+  }
+
+  .primary_menu {
+    display: grid;
+    width: 720px;
+    padding: 0 2rem;
+    gap: 0;
+    height: auto !important;
+    margin-right: 0;
+  }
+
+  .menu_link,
+  .dropdown_btn {
+    padding: 2.5rem 0 !important;
+    margin: 0;
+    text-align: center;
+    border-right: 0 !important;
+    font-size: 2.2rem;
+    line-height: 1;
+    width: 100%;
+    color: var(--white);
+  }
+
+  .dropdown_btn:hover p {
+    color: var(--white);
+  }
+
+  .dropdown_btn:hover img,
+  .dropdown_wrap.active .dropdown_btn img {
+    filter: var(--white_img);
+  }
+
+  .primary_menu span {
+    display: none;
+  }
+
+  /* ========= Dropdown menu ========== */
+  .menu_link.dropdown_wrap {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .dropdown_btn img {
+    filter: var(--white_img);
+    width: 1.5rem;
+    transition: 0.25s;
+    transform: rotate(90deg);
+  }
+
+  .dropdown_btn {
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+  }
+
+  .dropdown,
+  .dropdown_wrap:hover .dropdown {
+    position: relative;
+    top: 0;
+    padding: 1.5rem;
+    flex-direction: column;
+    gap: 2rem;
+    display: none;
+    pointer-events: none;
+    transform: translateY(0);
+    flex-direction: column;
+    opacity: 1;
+  }
+
+  .dropdown_wrap.active .dropdown {
+    opacity: 1;
+    pointer-events: all;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .dropdown_wrap {
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  .dropdown_links_wrap {
+    grid-template-columns: 1fr;
+    padding: 0;
+    width: 100%;
+  }
+
+  .dropdown_title img {
+    width: 1.5rem;
+    filter: var(--white_img);
+    transition: 0.25s;
+    transform: rotate(90deg);
+  }
+
+  .mobile_menu .header_right {
+    position: relative !important;
+  }
+
+  .dropdown_btn:before {
+    display: none;
+  }
+
+  .dropdown_list {
+    display: none;
+  }
+
+  .dropdown_links.active .dropdown_list {
+    display: grid;
+  }
+
+  .dropdown_list:before {
+    width: 100%;
+  }
+
+  .dropdown_title {
+    font-weight: 400;
+    color: var(--white);
+    padding-bottom: 0;
+  }
+
+  .dropdown_list a {
+    font-size: 1.4rem;
+  }
+
+  .dropdown_wrap .dropdown_btn {
+    padding: 2rem 0 !important;
+  }
+
+  .dropdown_wrap.menu_link {
+    padding: 0 !important;
+  }
+
+  .dropdown_wrap.active .dropdown_btn img,
+  .dropdown_links.active .dropdown_title img {
+    transform: rotate(-90deg);
+  }
+
+  .dropdown_list {
+    gap: 0.8rem;
+  }
+
+  .menu_img {
+    display: none;
+  }
+
+  .dropdown_links_wrap {
+    grid-template-columns: 1fr;
+    padding: 0;
+    width: 100%;
+  }
+
+  .dropdown {
+    width: 100%;
+    left: 0;
+  }
+
+  .dropdown_wrap {
+    margin: 0 1rem;
+  }
+
+  .dropdown_wrap .dropdown_btn:hover,
+  .dropdown_btn,
+  .dropdown_links_wrap:hover .dropdown_btn {
+    background: #000 !important;
+  }
+
+  .dropdown_list {
+    gap: 1.2rem;
+    padding-top: 1.5rem;
+  }
+  /*==================== home page end ============= */
+  /*/*==================== about page start =============*/
+  .about_us_items {
+    padding: 6rem 0 16rem 0 !important;
+  }
+  .about_us_text p {
+    margin-bottom: 2rem;
+  }
+  .about-location br {
+    display: block;
+  }
+  .def {
+    margin-bottom: 2rem;
+    font-size: 2.3rem;
+  }
+  .pr_45 {
+    padding-right: 1.5rem;
+  }
+
+  :root {
+    --menu_one: 4rem;
+    --menu_two: 6rem;
+    --fullMenuHeight: calc(var(--menu_one) + var(--menu_two));
+  }
+
+  .shopcart img {
+    width: 2rem;
+    margin-left: 1.5rem;
+  }
+
+  .dropdown::before {
+    display: none;
+  }
+
+  .footer_top .row {
+    gap: 3.5rem 0;
+  }
+
+  .footer_title {
+    padding-bottom: 2rem;
+  }
+  /*======================================================================================
+  ======================================== asib khan===================================
+  =========================================================================================== */
+  .page_name {
+    padding: 1.5rem 0;
+  }
+  
+  .review_slider .owl-item {
+    padding: 2rem;
+  }
+  .review-wrapper img {
+    width: 2.6rem;
+    margin-right: 1.2rem;
+  }
+  .review-author.pl_55 {
+    padding-left: 4rem;
+  }
+  .author-name h5 {
+    font-family: var(--barlow_c);
+    font-size: 2.3rem;
+  }
+  .review-author img {
+    margin-right: 1.5rem;
+  }
+  .about-service-wrapper {
+    text-align: center;
+    margin-bottom: 5rem;
+  }
+  .about-service-wrapper-img {
+    height: 4rem;
+    margin-bottom: 2rem;
+  }
+  .table-wrapper {
+    margin-bottom: 5rem;
+  }
+  td {
+    padding-top: 7.8rem;
+  }
+.contact-box button {
+	width: 100%;
+}
+  .product-choose-box .owl-thumbs .owl-thumb-item {
+    max-width: 70px;
+  }
+  .product-choose-content h6 {
+    padding-top: 1rem;
+  }
+  .product-choose-content h4 {
+    font-size: 3rem;
+  }
+  .product-gan .content h3 {
+    font-size: 4rem;
+  }
+  .content_gan {
+    padding: 0px 1rem;
+  }
+  .gan_ruls img {
+    width: 3rem;
+  }
+  .content_gan p {
+    font-size: 1.4rem;
+  }
+  .product-select-button .nice-select {
+    text-align: left !important;
+    font-size: 1.8rem;
+    margin: 0;
+    padding: 1.7rem;
+  }
+  .product-select-button .nice-select::after {
+    height: 8px;
+    width: 8px;
+  }
+}
+
+/*----- sm devices (tablets, 767px and down) -----*/
+@media (max-width: 767px) {
+  /* ============ default styles ============ */
+  html {
+    font-size: 55%;
+  }
+  h1 {
+    font-size: 5rem;
+    line-height: 1.1;
+  }
+  h2 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+  }
+  h3 {
+    font-size: 4rem;
+    line-height: 1.1;
+  }
+  h4 {
+    font-size: 2.5rem;
+  }
+  h5 {
+    font-size: 2.2rem;
+  }
+  h6 {
+    font-size: 2rem;
+  }
+  body {
+    font-size: 1.4rem;
+  }
+
+  /* padding margins sm */
+  .pb_65 {
+    padding-bottom: 4rem;
+  }
+  .pb_50 {
+    padding-bottom: 3.5rem;
+  }
+  .pb_35 {
+    padding-bottom: 2rem;
+  }
+  .pb_95 {
+    padding-bottom: 6rem;
+  }
+  .pt_40 {
+    padding-top: 2rem;
+  }
+  .pb_25 {
+    padding-bottom: 1.5rem;
+  }
+  .pb_40 {
+    padding-bottom: 2.5rem;
+  }
+  .pt_30 {
+    padding-top: 2rem;
+  }
+  /* padding margins sm */
+
+  .content {
+    text-align: center;
+    margin-bottom: 5rem;
+  }
+  .content .button {
+    margin: 0 auto;
+  }
+
+  /* menu */
+  .primary_menu {
+    width: 540px;
+  }
+
+  /* =============================== Home page ============================== */
+
+  .pb_50 {
+    padding-bottom: 3.2rem;
+  }
+
+  .logo img {
+    width: 12rem !important;
+  }
+
+  .news_img {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: 10rem;
+    top: -3rem;
+  }
+
+  .footer_links.pt_35 {
+    padding-top: 2rem;
+  }
+
+  .copywrite {
+    padding-top: 2.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .checkout_top p {
+    line-height: 1.2;
+  }
+
+  .button {
+    font-size: 2rem;
+    height: 5.5rem;
+    line-height: 1.2;
+    padding: 0 0.2rem;
+    gap: 1.5rem;
+  }
+
+  .button img {
+    width: 1.8rem;
+  }
+
+  .subscribe_row {
+    gap: 1rem;
+    height: auto;
+  }
+
+  .subscribe_form button {
+    font-size: 1.2rem;
+    gap: 1rem;
+  }
+
+  .subscribe_form {
+    padding: 0 1.2rem;
+  }
+
+  .subscribe_form input,
+  .subscribe_form input::placeholder {
+    font-size: 1.4rem;
+  }
+
+  .gallery_area {
+    padding: 4rem 0;
+  }
+  .gallery_img img {
+    width: 25rem;
+    height: 20rem;
+    object-fit: cover;
+  }
+
+  .subscribe_form input {
+    width: 100%;
+  }
+
+  .subscribe_form {
+    padding: 0;
+  }
+
+  .footer_logo img {
+    width: 18rem;
+  }
+
+  .footer_box p.text_17 {
+    padding: 2rem 0;
+  }
+
+  .mr_50 {
+    margin-right: 2.5rem;
+  }
+
+  .menu_top_links {
+    justify-content: center !important;
+  }
+
+  .menu_top_links p {
+    font-size: 1.2rem;
+  }
+
+  .telephone_icon {
+    width: 1.6rem;
+  }
+
+  .email_icon {
+    width: 2.2rem;
+  }
+
+  .mr_50 {
+    margin-right: 2.5rem;
+  }
+
+  .menu_top_links {
+    justify-content: center !important;
+  }
+
+  .menu_top_links p {
+    font-size: 1.2rem;
+  }
+
+  .telephone_icon {
+    width: 1.6rem;
+  }
+
+  .email_icon {
+    width: 2.2rem;
+  }
+
+  .service_box {
+    padding: 1rem 2rem;
+  }
+
+  .product_item {
+    padding: 2rem 1rem;
+  }
+  
+  /*======================================================================================
+  ======================================== asib khan===================================
+  =========================================================================================== */
+  
+  .mission-wrapper {
+    padding: 0;
+  }
+  td {
+    padding-top: 4rem;
+  }
+  .contact_but {
+    width: 100%;
+  }
+  .review_slider .owl-item {
+    padding: 4rem;
+  }
+  .product-choose-box .item img {
+    width: 100%;
+  }
+  .product-choose-box .owl-thumbs .owl-thumb-item {
+    max-width: 13rem;
+  }
+  .product-slider.owl-theme.owl-carousel.owl-loaded.owl-drag {
+    margin-bottom: 5rem;
+  }
+  .product-gan .content {
+    padding-right: 0;
+  }
+  
+  .content_gan p {
+  }
+  .content_gan img {
+    margin-right: 1rem;
+    width: 4rem;
+  }
+  .review-area {
+    padding-bottom: 0;
+  }
+  .content_gan {
+    padding: 0 2.38rem;
+  }
+  .product-select-button .nice-select::after {
+    right: 2rem;
+  }
+}
+
+/*----- xs devices (landscape phones, 575px and down) -----*/
+@media (max-width: 575px) {
+  html {
+    font-size: 2.6vw;
+  }
+
+  .content .button {
+    width: 100%;
+  }
+
+  /* menu */
+  .primary_menu {
+    width: 100%;
+  }
+
+  .subscribe_row {
+    width: 89.5%;
+  }
+  .slider {
+    margin-bottom: 0;
+    height: 60rem;
+  }
+  .slider__thumbs {
+    height: 10rem;
+    width: calc(100% - 7rem);
+    margin: 0 1.6rem;
+  }
+  .product-price-details {
+    padding-top: 0;
+  }
+  .page_name_content a,
+  .page_name_content span {
+    font-size: 1.5rem;
+  }
+
+  /* =============== Shahriar code ================ */
+  .controls {
+    width: calc(100% + 4rem);
+    transform: translateX(-2rem);
+    padding: 0 2rem;
+  }
+
+  .primary_menu {
+    width: calc(100% + 4rem);
+  }
+
+  .primary_menu .menu_link {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+
+  .slider__image img {
+    height: auto;
+  }
+
+  .slider__images {
+    height: 38rem;
+  }
+  
+  /*======================================================================================
+  ======================================== asib khan===================================
+  =========================================================================================== */
+  .product-img {
+    margin-bottom: 1rem;
+  }
+  .cart_product {
+    display: inline-block !important;
+  }
+  .cart-box span {
+    margin: 1rem 0;
+    display: inline-block;
+  }
+  .accordion-body {
+    padding: 0rem 2rem 2rem 2rem;
+  }
+  .accordion-item .accordion-button {
+    padding: 2rem 2rem;
+  }
+  .accordion-button h6 {
+    font-size: 1.8rem;
+    padding-right: 2rem;
+  }
+  .product-choose-box .owl-thumbs .owl-thumb-item {
+    max-width: 7.29rem;
+  }
+  .button {
+    width: auto;
+  }
+  .quantity-product {
+    padding-right: 0;
+  }
+  .product-choose-content h6::before {
+    top: 78%;
+    width: 16.5rem;
+    left: 17rem;
+  }
+  .product-gan .content {
+    padding-right: 0;
+  }
+  
+  .content_gan {
+    padding: 0;
+    border: none;
+    margin-bottom: 2rem;
+  }
+  .content_gan:last-child {
+    margin-bottom: 0;
+  }
+  .content_gan p {
+    text-align: left;
+    font-size: 2.2rem;
+  }
+  .content_gan img {
+    margin-right: 2rem;
+    width: 5rem;
+  }
+  
+  .gan_ruls {
+    display: inline-block;
+    padding: 2rem 0;
+  }
+}
